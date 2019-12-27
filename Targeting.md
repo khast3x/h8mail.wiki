@@ -26,24 +26,24 @@ h8mail is very flexible with finding emails. Since h8mail uses [regular expressi
 
 ### CLI
 
-The simplest way to target an email is with `-t`:  
+* The simplest way to target an email is with `-t`:  
 ```shell
 > h8mail -t john.smith@gmail.com
 ```
 
-You can add multiple targets in a single run:
+* You can add multiple targets in a single run:
 ```shell
 > h8mail -t john.smith@gmail.com alice.smith@gmail.com
 ```
 
 ### Files and folders
 
-You can tell h8mail to look for emails in files:
+* You can tell h8mail to look for emails in files:
 ```shell
 > h8mail -t my_targets.txt more_targets.html
 ```
 
-And even folders. This includes globing (*):
+* And even folders. This includes globing (*):
 ```shell
 > h8mail -t crawled_website/ 
 > h8mail -t data_dump/*.sql data_dump/*.html
@@ -110,17 +110,17 @@ Here is the full list of the supported queries by API provider (excluding the em
 Custom queries are used when querying remote providers.  
 When looking for custom data from [local file searching](todo), use the `--loose` option instead.   
 
-Searching for the username 'jsmith99' using default scylla.sh API:
+* Searching for the username 'jsmith99' using default scylla.sh API:
 ```shell
 > h8mail -t jsmith99 -q username
 ```
 
-Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](todo).
+* Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](todo).
 ```shell
 > h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
 ```
 
-Searching for all breached emails for a domain name:
+* Searching for all breached emails for a domain name:
 ```shell
 > h8mail -t evilcorp.com -q domain
 ```
