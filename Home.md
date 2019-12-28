@@ -3,3 +3,10 @@ Welcome to the h8mail wiki!
 This wiki covers h8mail usage and features.  
 
 The wiki is written using the UNIX directory format, but can very well be ran with Windows file system if using h8mail on Windows.
+
+h8mail identifies breach data relevant to the user's input using multiple API services, as well as multi-processed local search. By default h8mail will use scylla.sh and emailrep.io, which is already plenty to identify breaches and find some password.  
+
+But h8mail becomes especially powerful when used with registered API keys. You can read more about API key usage [here](todo).  
+
+To start using h8mail, target an email or a file containing emails using `-t`.
+

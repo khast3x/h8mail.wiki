@@ -1,6 +1,12 @@
+*h8mail was initially developed to target emails, as the name suggests.  
+Many features have since been added, making h8mail's targeting scope very large.*  
+
+*h8mail can still target emails, but can also look for usernames, IPs, hashs, re-used passwords and even domain names.  
+Furthermore, h8mail can parse local files and remote URLs to find emails.*
+
+
 ## Table of Content
 
-- [Table of Content](#Table-of-Content)
 - [Targeting basics](#Targeting-basics)
   - [CLI](#CLI)
   - [Files and folders](#Files-and-folders)
@@ -10,15 +16,6 @@
   - [Source providers - emails only](#Source-providers---emails-only)
   - [Source providers - custom queries](#Source-providers---custom-queries)
   - [Using custom queries](#Using-custom-queries)
-
-
-*h8mail was initially developed to target emails, as the name suggests.  
-Many features have since been added, making h8mail's targeting scope very large.*  
-
-*h8mail can still target emails, but can also look for usernames, IPs, hashs, re-used passwords and even domain names.  
-Furthermore, h8mail can parse local files and remote URLs to find emails.*
-
-
 
 ## Targeting basics
 
@@ -61,7 +58,7 @@ Such as:
 
 ## Targeting beyond emails
 
-*This section covers search operators with h8mail's custom queries*
+*This section covers search operators with h8mail's custom queries. You can specify your data type with the *custom query* option `-q` or `--custom-query`.*
 
 ### Available data to query
 
