@@ -3,7 +3,7 @@
 
 ## Targeting beyond emails
 
-Using search operators expands greatly the amount of data you can correlate. h8mail can handle custom queries thanks scylla.sh's API.  
+Using search operators greatly expands the amount of data you can correlate. h8mail can handle custom queries thanks scylla.sh's API.  
 Adding API keys significantly increases h8mail's power, so be sure to use them
 
 ### Available data to query
@@ -58,7 +58,7 @@ When looking for custom data from [local file searching](todo), use the `--loose
 > h8mail -t jsmith99 -q username
 ```
 
-* Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](todo).
+* Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](todo):
 ```shell
 > h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
 ```
