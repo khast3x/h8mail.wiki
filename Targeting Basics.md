@@ -1,7 +1,7 @@
 *h8mail was initially developed to target emails, as the name suggests.  
 Many features have since been added, making h8mail's targeting scope very large.*  
 
-*h8mail can still target emails, but can also look for usernames, IPs, hashs, re-used passwords and even domain names.  
+*h8mail can now also look for usernames, IPs, hashs, re-used passwords and even domain names.  
 Furthermore, h8mail can parse local files and remote URLs to find emails.*
 
 

@@ -3,6 +3,8 @@
 
 ## Targeting beyond emails
 
+Using search operators expands greatly the amount of data you can correlate. h8mail can handle custom queries thanks scylla.sh's API.  
+Adding API keys significantly increases h8mail's power, so be sure to use them
 
 ### Available data to query
 
