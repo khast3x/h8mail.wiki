@@ -2,8 +2,8 @@
 
 ## Local Search
 
-Local search for clear-text can be performed using `-lb` or `--local-breach`.   
-Local search for `tar.gz` file can be performed using `-gz` or `--gzip`.  
+Local search for **clear-text** files can be performed using `-lb` or `--local-breach`.   
+Local search for **tar.gz compressed** files can be performed using `-gz` or `--gzip`.  
 You can pass multiple files or folders for each options.
 
 
@@ -13,27 +13,28 @@ Similar to the `-t` option, the `-lb` and `-gz` options can be given files, fold
 
 * Using globing for a clear-text search:
 ```bash
-> h8mail -t john.smith@gmail.com -lb ./Leaks/2019-* -sk
+h8mail -t john.smith@gmail.com -lb ./Leaks/2019-* -sk
 ```
 * Using multiple glob inputs, looking through .tar.gz compressed local data:
 ```bash
-> h8mail -t john.smith@gmail.com -gz ../Collection1/ ../Collection2/EU_* -sk
+h8mail -t john.smith@gmail.com -gz ../Collection1/ ../Collection2/EU_* -sk
 ```
 
 * Since h8mail will target all implicitly indicated files, you can also glob with the extension:
 ```bash
-> h8mail -t targets.txt -gz dump/*.tar.gz -sk
+h8mail -t targets.txt -gz dump/*.tar.gz -sk
 ```
 
 * Looking for all emails from target domain:
 ```bash
-> h8mail -t evilcorp.com -gz ../Collection1/ -sk --loose
+h8mail -t evilcorp.com -gz ../Collection1/ -sk --loose
 ```
 
 * Run multiple searches with regrouped results:
 ```bash
-> h8mail -t targets.txt -lb ../Collection99/ -c h8mail_config.ini -o search_output.csv
+h8mail -t targets.txt -lb ../Collection99/ -c h8mail_config.ini -o search_output.csv
 ```
+____
 
 ### Local search mechanics
 
@@ -53,7 +54,7 @@ You can use h8mail to look for "loose" patterns in local files using the `--loos
 Keep in mind that using custom query with `-q` performs an implicit `--loose` an thus will not look for email patterns when targeting.  
 This will also performs an implicit `-sk` option and will not query default providers.
 
-
+____
 
 ### Breach Compilation
 
@@ -65,10 +66,12 @@ h8mail was built using the Breach Compilation version referenced [here](https://
 
 To use this option, simply point `-bc` to the downloaded BreachCompilation folder.
 ```bash
-> h8mail -t targets.txt -bc ./BreachedCompilation/ -sk
+h8mail -t targets.txt -bc ./BreachedCompilation/ -sk
 ```
 
 A blog post demonstrating h8mail and the Breach Compilation with Docker can be found [here](https://khast3x.club/h8mail/2019/06/07/docker-h8mail/).  
+
+____
 
 ## TLDR
 

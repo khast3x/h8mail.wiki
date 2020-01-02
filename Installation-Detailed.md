@@ -1,4 +1,4 @@
-## :tangerine: Install
+## Install
 
 
 ### Requirements
@@ -23,7 +23,7 @@ For troubleshooting, check the [Troubleshooting](#tangerine-troubleshooting) sec
 [![h8mail-install.gif](https://i.postimg.cc/Vs9vznN3/h8mail-install.gif)](https://postimg.cc/c6H0mKwm)
 *The above illustration showcases installing h8mail using `--user`*
 
-
+____
 
 ### From sources
 
@@ -52,22 +52,4 @@ Or just running it as a module:
 ```bash
 $ cd h8mail/
 $ python -m h8mail -h
-```
-
-----
-
-## Update
-
-```bash
-$ pip3 install --upgrade h8mail
-```
-
-Use `--user` at the end if getting a permission message from pip
-
-----
-
-## Docker
-
-```bash
-$ docker run -ti kh4st3x00/h8mail -h
 ```

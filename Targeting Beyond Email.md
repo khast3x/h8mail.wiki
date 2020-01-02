@@ -55,15 +55,15 @@ When looking for custom data from [local file searching](todo), use the `--loose
 
 * Searching for the username 'jsmith99' using default scylla.sh API:
 ```shell
-> h8mail -t jsmith99 -q username
+h8mail -t jsmith99 -q username
 ```
 
 * Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](todo):
 ```shell
-> h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
+h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
 ```
 
 * Searching for all breached emails for a domain name:
 ```shell
-> h8mail -t evilcorp.com -q domain
+h8mail -t evilcorp.com -q domain
 ```
