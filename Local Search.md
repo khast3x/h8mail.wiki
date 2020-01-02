@@ -11,26 +11,26 @@ You can pass multiple files or folders for each options.
 
 Similar to the `-t` option, the `-lb` and `-gz` options can be given files, folders and globs (*) as local search parameters.
 
-* Using globing for a clear-text search:
+Using globing for a clear-text search:
 ```bash
 $ h8mail -t john.smith@gmail.com -lb ./Leaks/2019-* -sk
 ```
-* Using multiple glob inputs, looking through .tar.gz compressed local data:
+Using multiple glob inputs, looking through .tar.gz compressed local data:
 ```bash
 $ h8mail -t john.smith@gmail.com -gz ../Collection1/ ../Collection2/EU_* -sk
 ```
 
-* Since h8mail will target all implicitly indicated files, you can also glob with the extension:
+Since h8mail will target all implicitly indicated files, you can also glob with the extension:
 ```bash
 $ h8mail -t targets.txt -gz dump/*.tar.gz -sk
 ```
 
-* Looking for all emails from target domain:
+Looking for all emails from target domain:
 ```bash
 $ h8mail -t evilcorp.com -gz ../Collection1/ -sk --loose
 ```
 
-* Run multiple searches with regrouped results:
+Run multiple searches with regrouped results:
 ```bash
 $ h8mail -t targets.txt -lb ../Collection99/ -c h8mail_config.ini -o search_output.csv
 ```

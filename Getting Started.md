@@ -28,18 +28,18 @@ $ docker run -ti kh4st3x00/h8mail -h
 
 ## Usage
 
-* Query for a single target
+Query for a single target
 
 ```bash
 $ h8mail -t target@example.com
 ```
 
-* Query for list of targets, indicate config file for API keys, output to `pwned_targets.csv`
+Query for list of targets, indicate config file for API keys, output to `pwned_targets.csv`
 ```bash
 $ h8mail -t targets.txt -c config.ini -o pwned_targets.csv
 ```
 
-* Search every .gz file for targets found in targets.txt locally
+Search every .gz file for targets found in targets.txt locally
 
 ```bash
 $ h8mail -t targets.txt -gz /tmp/Collection1/ -sk

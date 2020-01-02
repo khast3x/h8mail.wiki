@@ -11,24 +11,24 @@ h8mail is very flexible with finding emails. Since h8mail uses [regular expressi
 
 ### CLI
 
-* The simplest way to target an email is with `-t`:  
+The simplest way to target an email is with `-t`:  
 ```shell
 $ h8mail -t john.smith@gmail.com
 ```
 
-* You can add multiple targets in a single run:
+You can add multiple targets in a single run:
 ```shell
 $ h8mail -t john.smith@gmail.com alice.smith@gmail.com
 ```
 
 ### Files and folders
 
-* You can tell h8mail to look for emails in files:
+You can tell h8mail to look for emails in files:
 ```shell
 $ h8mail -t my_targets.txt more_targets.html
 ```
 
-* And even folders. This includes globing (*):
+And even folders. This includes globing (*):
 ```shell
 $ h8mail -t crawled_website/ 
 $ h8mail -t data_dump/*.sql data_dump/*.html
