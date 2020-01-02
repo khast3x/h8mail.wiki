@@ -13,26 +13,26 @@ Similar to the `-t` option, the `-lb` and `-gz` options can be given files, fold
 
 * Using globing for a clear-text search:
 ```bash
-h8mail -t john.smith@gmail.com -lb ./Leaks/2019-* -sk
+$ h8mail -t john.smith@gmail.com -lb ./Leaks/2019-* -sk
 ```
 * Using multiple glob inputs, looking through .tar.gz compressed local data:
 ```bash
-h8mail -t john.smith@gmail.com -gz ../Collection1/ ../Collection2/EU_* -sk
+$ h8mail -t john.smith@gmail.com -gz ../Collection1/ ../Collection2/EU_* -sk
 ```
 
 * Since h8mail will target all implicitly indicated files, you can also glob with the extension:
 ```bash
-h8mail -t targets.txt -gz dump/*.tar.gz -sk
+$ h8mail -t targets.txt -gz dump/*.tar.gz -sk
 ```
 
 * Looking for all emails from target domain:
 ```bash
-h8mail -t evilcorp.com -gz ../Collection1/ -sk --loose
+$ h8mail -t evilcorp.com -gz ../Collection1/ -sk --loose
 ```
 
 * Run multiple searches with regrouped results:
 ```bash
-h8mail -t targets.txt -lb ../Collection99/ -c h8mail_config.ini -o search_output.csv
+$ h8mail -t targets.txt -lb ../Collection99/ -c h8mail_config.ini -o search_output.csv
 ```
 ____
 
@@ -66,7 +66,7 @@ h8mail was built using the Breach Compilation version referenced [here](https://
 
 To use this option, simply point `-bc` to the downloaded BreachCompilation folder.
 ```bash
-h8mail -t targets.txt -bc ./BreachedCompilation/ -sk
+$ h8mail -t targets.txt -bc ./BreachedCompilation/ -sk
 ```
 
 A blog post demonstrating h8mail and the Breach Compilation with Docker can be found [here](https://khast3x.club/h8mail/2019/06/07/docker-h8mail/).  
