@@ -7,7 +7,7 @@ This page will ocver how to get started with h8mail, and should act as an organi
   * setup.py
 * Updating
 * Removing
-* API Keys
+* Link to page about API Keys
   * Genconf
   * emailrep.io
   * hunter.io
