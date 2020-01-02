@@ -6,23 +6,6 @@ Local search for clear-text can be performed using `-lb` or `--local-breach`.
 Local search for `tar.gz` file can be performed using `-gz` or `--gzip`.  
 You can pass multiple files or folders for each options.
 
-### Local searching basics
-
-h8mail can search local data for your target. When using the `-lb` or `-gz` options, h8mail performs a multi-processed search, using one separate process for each file, one worker for each core your CPU has (python default).  
-The local search can be performed in combination with the online scans using the provided APIs, or stay offline using the `-sk` option.  
-
-#### Multi processing
-
-By default, h8mail's local search uses multi processing.
-Performing a multi process search is fast, and to keep it fast information is not shared between processes unless the search is complete.   
-This also means that h8mail will not show a precise search status while a file is being searched. This can sometimes be stressful for bigger files.    
-If you wish to cancel multi-processed search, and search files one by one instead, simply use `-sf` or `--single-file`. This will also show a more precise progress of the current local search.
-
-#### Loose and offline search
-
-You can use h8mail to look for "loose" patterns in local files using the `--loose` options, and keep the search offline by skipping default providers with `-sk` or `--skip`.    
-Keep in mind that using custom query with `-q` performs an implicit `--loose` an thus will not look for email patterns when targeting.  
-This will also performs an implicit `-sk` option and will not query default providers.
 
 ### Targeting and searching
 
@@ -51,6 +34,26 @@ Similar to the `-t` option, the `-lb` and `-gz` options can be given files, fold
 ```bash
 > h8mail -t targets.txt -lb ../Collection99/ -c h8mail_config.ini -o search_output.csv
 ```
+
+### Local search mechanics
+
+h8mail can search local data for your target. When using the `-lb` or `-gz` options, h8mail performs a multi-processed search, using one separate process for each file, one worker for each core your CPU has (python default).  
+The local search can be performed in combination with the online scans using the provided APIs, or stay offline using the `-sk` option.  
+
+#### Multi processing
+
+By default, h8mail's local search uses multi processing.
+Performing a multi process search is fast, and to keep it fast information is not shared between processes unless the search is complete.   
+This also means that h8mail will not show a precise search status while a file is being searched. This can sometimes be stressful for bigger files.    
+If you wish to cancel multi-processed search, and search files one by one instead, simply use `-sf` or `--single-file`. This will also show a more precise progress of the current local search.
+
+#### Loose and offline search
+
+You can use h8mail to look for "loose" patterns in local files using the `--loose` options, and keep the search offline by skipping default providers with `-sk` or `--skip`.    
+Keep in mind that using custom query with `-q` performs an implicit `--loose` an thus will not look for email patterns when targeting.  
+This will also performs an implicit `-sk` option and will not query default providers.
+
+
 
 ### Breach Compilation
 
