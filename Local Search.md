@@ -65,6 +65,8 @@ To use this option, simply point `-bc` to the downloaded BreachCompilation folde
 > h8mail -t targets.txt -bc ./BreachedCompilation/ -sk
 ```
 
+A blog post demonstrating h8mail and the Breach Compilation with Docker can be found [here](https://khast3x.club/h8mail/2019/06/07/docker-h8mail/).  
+
 ## TLDR
 
 *h8mail can search clear-text files using `-lb` and tar.gz files using `-gz`.*  
