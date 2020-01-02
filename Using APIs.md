@@ -1,0 +1,70 @@
+*h8mail is powered by APIs. Adding APIs increases h8mail's power.*
+
+## Using APIs
+
+h8mail is compatible with most breach searching APIs.  
+These services require user registration. Depending of the service, you can get a free API key for lesser data, and purchasable keys for all the data.  
+These services keep their databases updated with newer breaches, giving access to **a lot** of leaked data.
+
+### API Providers
+
+#### API providers - emails only
+
+Adding API keys from additional API services will further enrich your results.
+
+Some APIs only work for emails. This is the case for:
+* [emailrep.io](https://emailrep.io/key) (default - free tier)
+* [hunter.io](https://hunter.io/api) (default - free tier)
+* [haveibeenpwned.com](https://haveibeenpwned.com/API/Key)
+
+#### API providers - custom queries
+
+The rest of the included APIs support different types of data to target.
+This includes:
+* [leak-lookup.com](http://leak-lookup.com/api)
+* [scylla.sh](scylla.sh) (default) - [Donate!](https://www.buymeacoffee.com/Eiw47ImnT)
+* [snusbase.com](https://snusbase.com/register)
+* [weleakinfo.com](https://weleakinfo.com/api)
+
+Here is the list of the supported queries by API provider (excluding the email-only APIs):
+
+|            |      username      |       domain       |        hash        |      password      |         ip         |
+|------------|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
+| WeLeakInfo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| LeakLookup | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
+| Snusbase   | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Scylla   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+
+____
+
+### Configuration file & keys
+
+h8mail can generate a template configuration file in the current working directory using `-g`.  
+h8mail can read keys by using a `h8mail_config.ini` file with `-c`, or by passing keys from the command line directly with `-k`.
+
+
+
+The configuration file format is as follows:
+```ini
+[h8mail]
+hunterio =
+hibp =
+snusbase_url =
+snusbase_token =
+; leak-lookup_pub = 1bf94ff907f68d511de9a610a6ff9263
+leak-lookup_priv =
+weleakinfo_pub =
+weleakinfo_priv =
+emailrep = 
+dehashed =
+```
+
+In the above example, you'll notice a Leak-lookup public key, graciously generated for h8mail users. To activate, uncomment the line and make sure to pass to config file. The API can sometimes timeout. If that's the case, simply relaunch. 
+
+
+
+Keys and their respective values can also be passed from the command line, with the `-k` option. Format is like so:  
+```
+$ h8mail -t john.smith@evilcorp.com -k "K=V, K=V" "K=V"
+$ h8mail -t john.smith@evilcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6ff9263"
+```
