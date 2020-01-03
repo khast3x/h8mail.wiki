@@ -3,7 +3,7 @@
 ## Using APIs
 
 h8mail is compatible with most breach searching APIs.  
-These services require user registration. Depending of the service, you can get a free API key for lesser data, and purchasable keys for all the data.  
+These services require user registration. Depending of the service, you can get a free API key for less data, and purchasable keys for all the data.  
 These services keep their databases updated with newer breaches, giving access to **a lot** of leaked data.
 
 ### API Providers
@@ -17,12 +17,12 @@ Some APIs only work for emails. This is the case for:
 * [hunter.io](https://hunter.io/api) (default - free tier)
 * [haveibeenpwned.com](https://haveibeenpwned.com/API/Key)
 
-#### API providers - custom queries
+#### API providers - full breach data
 
 The rest of the included APIs support different types of data to target.
 This includes:
-* [leak-lookup.com](http://leak-lookup.com/api)
 * [scylla.sh](scylla.sh) (default) - [Donate!](https://www.buymeacoffee.com/Eiw47ImnT)
+* [leak-lookup.com](http://leak-lookup.com/api)
 * [snusbase.com](https://snusbase.com/register)
 * [weleakinfo.com](https://weleakinfo.com/api)
 

@@ -44,3 +44,6 @@ $ h8mail -u my_extracted_urls.txt
 ```
 
 
+_____
+
+You can read about more advanced targeting [here](Targeting-Beyond-Email).

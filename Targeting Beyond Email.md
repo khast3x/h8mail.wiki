@@ -51,14 +51,14 @@ Here is the full list of the supported queries by API provider (excluding the em
  You can specify your data type with the *custom query* option `-q` or `--custom-query`. This tells h8mail to skip email pattern recognition when targeting (similar to `--loose`).
 
 Custom queries are used when querying remote providers.  
-When looking for custom data from [local file searching](todo), use the `--loose` option instead.   
+When looking for custom data from [local file searching](Local-Search), use the `--loose` option instead.   
 
 Searching for the username 'jsmith99' using default scylla.sh API:
 ```shell
 $ h8mail -t jsmith99 -q username
 ```
 
-Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](todo):
+Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](Using-APIs):
 ```shell
 $ h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
 ```

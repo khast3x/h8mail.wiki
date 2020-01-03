@@ -19,12 +19,6 @@ $ pip3 install --upgrade h8mail
 
 Use `--user` at the end if getting a permission message from pip
 
-### Docker
-
-```bash
-$ docker run -ti kh4st3x00/h8mail -h
-```
-
 
 ## Usage
 
@@ -51,7 +45,10 @@ $ h8mail -t targets.txt -gz /tmp/Collection1/ -sk
 :arrow_right: You can read more about targeting emails with examples [here](Targeting-Basics).  
 :arrow_right: Targeting usernames, IPs, hashs, reused passwords and domain names can be found [here](Targeting-Beyond-Email).   
 :arrow_right: Using locally available breaches with h8mail can be found [here](Local-Search).  
-:zap: Increasing search power with APIs can be found [here](Using-APIs).
+:arrow_right: Increasing :zap:search power:zap: with APIs can be found [here](Using-APIs).
+
+
+* [Detailed Install](Install)
 
 ____
 

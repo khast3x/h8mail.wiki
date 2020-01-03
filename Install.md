@@ -53,3 +53,11 @@ Or just running it as a module:
 $ cd h8mail/
 $ python -m h8mail -h
 ```
+_____
+
+### Docker
+
+```bash
+$ docker run -ti kh4st3x00/h8mail -h
+$ docker run -ti kh4st3x00/h8mail -t john.smith@evilcorp.com
+```
