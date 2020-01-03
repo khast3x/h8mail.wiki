@@ -42,13 +42,15 @@ $ h8mail -t targets.txt -gz /tmp/Collection1/ -sk
 
 ## What's next
 
-* [Read more about targeting emails with examples](Targeting-Basics)  
-* [Targeting usernames, IPs, hashs, reused passwords and domain names](Targeting-Beyond-Email)   
-* [Using locally available breaches with h8mail](Local-Search)  
+* [Read more about targeting emails with examples](Targeting-Basics)
+* [Targeting usernames, IPs, hashs, reused passwords and domain names](Targeting-Beyond-Email)
+* [Using locally available breaches with h8mail](Local-Search)
 * [Increasing **:zap:search power:zap:** with APIs](Using-APIs)
 
-
+Or milder but still important:
 * [Detailed Install](Install)
+* [Troubleshooting](Troubleshooting)
+* [Saving Results](Saving-Results)
 
 ____
 
