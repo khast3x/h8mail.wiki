@@ -18,7 +18,7 @@ This is the preferred method to install h8mail, as it will always install the mo
 *Please note*:  
 If you don't have [`pip`](https://pip.pypa.io) installed, this [Python installation guide](http://docs.python-guide.org/en/latest/starting/installation/) can guide
 you through the process.  
-For troubleshooting, check the [Troubleshooting](#tangerine-troubleshooting) section.
+For troubleshooting, check the [Troubleshooting](Troubleshooting) section.
 
 [![h8mail-install.gif](https://i.postimg.cc/Vs9vznN3/h8mail-install.gif)](https://postimg.cc/c6H0mKwm)
 *The above illustration showcases installing h8mail using `--user`*

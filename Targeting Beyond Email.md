@@ -6,6 +6,28 @@
 Using search operators greatly expands the amount of data you can correlate. h8mail can handle custom queries thanks scylla.sh's API.  
 Adding API keys significantly increases h8mail's power, so be sure to use them
 
+### Using custom queries
+
+ You can specify your data type with the *custom query* option `-q` or `--custom-query`. This tells h8mail to skip email pattern recognition when targeting (similar to `--loose`).
+
+Custom queries are used when querying remote providers.  
+When looking for custom data from [local file searching](Local-Search), use the `--loose` option instead.   
+
+Searching for the username 'jsmith99' using default scylla.sh API:
+```shell
+$ h8mail -t jsmith99 -q username
+```
+
+Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](Using-APIs):
+```shell
+$ h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
+```
+
+Searching for all breached emails for a domain name:
+```shell
+$ h8mail -t evilcorp.com -q domain
+```
+
 ### Available data to query
 
 h8mail can perform lookups on various data types.  
@@ -45,25 +67,3 @@ Here is the full list of the supported queries by API provider (excluding the em
 | LeakLookup | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
 | Snusbase   | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Scylla.sh  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-
-### Using custom queries
-
- You can specify your data type with the *custom query* option `-q` or `--custom-query`. This tells h8mail to skip email pattern recognition when targeting (similar to `--loose`).
-
-Custom queries are used when querying remote providers.  
-When looking for custom data from [local file searching](Local-Search), use the `--loose` option instead.   
-
-Searching for the username 'jsmith99' using default scylla.sh API:
-```shell
-$ h8mail -t jsmith99 -q username
-```
-
-Searching for hashs from a file (one per line), with additional API keys from the [h8mail configuration file](Using-APIs):
-```shell
-$ h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
-```
-
-Searching for all breached emails for a domain name:
-```shell
-$ h8mail -t evilcorp.com -q domain
-```

@@ -1,7 +1,7 @@
 
 ### Python version & Kali
 
-* The above instructions assume you are running **python3 as default**. If unsure, type the following in your terminal.  
+* The instructions assume you are running **python3 as default**. If unsure, type the following in your terminal.  
 It should be either `Python 3.*` or `Python 2.*` :
 ```bash
 $ python --version
