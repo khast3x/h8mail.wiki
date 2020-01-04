@@ -1,6 +1,6 @@
 You can save results as a CSV file using `-o` or `--output`.
 
-## Saved results
+### Saved results
 
 h8mail saves the results using three columns:
 * **Target**: the input data fed as target

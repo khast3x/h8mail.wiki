@@ -13,6 +13,13 @@ h8mail identifies breach data relevant to the user's input using multiple API se
 h8mail becomes especially powerful when used with registered API keys and local credential dumps.  
 You can read more about API key usage [here](Using-APIs) and local search [here](Local-Search).  
 
-To read the documentation from the start, follow this link:
-
 ## :arrow_right: [Getting Started](Getting-Started)
+
+* [Detailed Install](Install)
+* [Targeting Basics](Targeting-Basics)
+* [Targeting Beyond Email](Targeting-Beyond-Email)
+* [Using APIs](Using-APIs)
+* [Local Search](Local-Search)
+* [Demonstrations](Demonstrations)
+* [Chasing](Chasing)
+* [Troubleshooting](Troubleshooting)
