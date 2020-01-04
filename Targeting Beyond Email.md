@@ -32,38 +32,11 @@ $ h8mail -t fcorp.com -q domain
 
 h8mail can perform lookups on various data types.  
 This includes:  
-* email (default)
-* username
-* hash
-* IP
-* domain
-* password
+* **email** (default)
+* **username**
+* **hash**
+* **ip**
+* **domain**
+* **password**
 
 By default, h8mail will search for emails, using emailrep.io, hunter.io and scylla.sh.
-
-### Source providers - emails only
-
-Adding API keys from additional API services will further enrich your results.
-
-Some APIs only work for emails. This is the case for:
-* emailrep.io
-* hunter.io
-* haveibeenpwned.com (HIBP)
-
-### Source providers - custom queries
-
-The rest of the included APIs support different types of data to target.
-This includes:
-* weleakinfo.com
-* leak-lookup.com
-* snusbase.com
-* scylla.sh (default)
-
-Here is the full list of the supported queries by API provider (excluding the email-only APIs):
-
-|            |      username      |       domain       |        hash        |      password      |         ip         |
-|------------|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
-| WeLeakInfo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| LeakLookup | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
-| Snusbase   | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Scylla.sh  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
