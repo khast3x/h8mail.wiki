@@ -59,3 +59,11 @@ _____
 $ docker run -ti kh4st3x00/h8mail -h
 $ docker run -ti kh4st3x00/h8mail -t john.smith@fcorp.com
 ```
+
+### Update
+
+```bash
+$ pip3 install --upgrade h8mail
+```
+
+Use `--user` at the end if getting a permission message from pip

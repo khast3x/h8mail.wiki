@@ -1,6 +1,6 @@
 
 *This page helps newcomers quickly setup a demonstration*  
-*You can hide the last characters of the password using `--hide`*
+*You can hide the last characters of the passwords using `--hide`*
 
 h8mail was initially developed as a PoC that would ultimately help secure budget for the next quarter.  
 This also explains why I chose a more colorful approach for outputs.  
@@ -81,4 +81,67 @@ Execution time (seconds):   13.989517450332642
 Done
 
 
+```
+
+#### Targeting your whole domain
+
+Or instead you might want to hit all emails from your firm's domain:
+```shell
+$ h8mail -t fcorp.com -q domain -c h8mail_config.ini --hide
+
+***snip***
+
+[~] Target factory started for fcorp.com
+[~] [fcorp.com]>[scylla.sh]
+ __________________________________________________________________________________________
+ 
+[>] Showing results for fcorp.com
+SCYLLA_SOURCE  |            fcorp.com > exploit.in
+SCYLLA_EMAIL   |            fcorp.com > ......@fcorp.com
+SCYLLA_PASSWORD|            fcorp.com > aq1aq1aq1
+SCYLLA_SOURCE  |            fcorp.com > exploit.in
+SCYLLA_EMAIL   |            fcorp.com > ......@fcorp.com
+SCYLLA_PASSWORD|            fcorp.com > aq4aq4aq4
+SCYLLA_EMAIL   |            fcorp.com > www.dirtymac01@fcorp.com,www.dirtymac01@fcorp.com,www.dirtymac01@fcorp.com
+SCYLLA_HASH    |            fcorp.com > 0x1D9E2B624FAF9DFF43A23473A589BA5B839D99CA
+SCYLLA_USERNAME|            fcorp.com > 75445061
+SCYLLA_SOURCE  |            fcorp.com > 000webhost.com
+SCYLLA_EMAIL   |            fcorp.com > moes@fcorp.com
+SCYLLA_LASTIP  |            fcorp.com > 82.23.109.200
+SCYLLA_PASSWORD|            fcorp.com > superman123
+SCYLLA_SOURCE  |            fcorp.com > 000webhost.com
+SCYLLA_EMAIL   |            fcorp.com > fred@fcorp.com
+SCYLLA_LASTIP  |            fcorp.com > 
+SCYLLA_PASSWORD|            fcorp.com > mudfish1
+***snip***
+SCYLLA_PASSWORD|            fcorp.com > 1234hoedjevanpapier
+SCYLLA_SOURCE  |            fcorp.com > 000webhost.com
+SCYLLA_EMAIL   |            fcorp.com > alogan@fcorp.com
+SCYLLA_LASTIP  |            fcorp.com > 131.107.0.74
+SCYLLA_PASSWORD|            fcorp.com > 1secret
+SCYLLA_SOURCE  |            fcorp.com > 000webhost.com
+SCYLLA_EMAIL   |            fcorp.com > crap46@fcorp.com
+SCYLLA_LASTIP  |            fcorp.com > 213.239.192.110
+SCYLLA_PASSWORD|            fcorp.com > birmingham000
+__________________________________________________________________________________________
+                                   Session Recap:  
+                 Target                  |                   Status                  
+__________________________________________________________________________________________
+
+             fcorp.com               |          Breach Found (77 elements)        
+__________________________________________________________________________________________
+
+Execution time (seconds):   3.903327226638794  
+Done
+```
+
+
+
+### The budget nuclear data breach demonstration
+
+You might be having trouble getting the desired output if the number of emails gathered or found data is not enough.  
+h8mail includes a feature called [Chasing](Chasing) which hunts down related emails, and automatically scans them for leaked data.  
+This can be done like so:
+```shell
+$ h8mail -t fcorp.com -q domain --chase 4 --power-chase -c h8mail_config.ini --hide
 ```

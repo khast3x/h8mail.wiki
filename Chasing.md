@@ -15,7 +15,7 @@ When chasing is activated, h8mail will recursively call chasing functions on fou
 
 The best way to start with this feature is by getting a free hunter.io key. A breach services as [documented here](Using-APIs) is best. 
 
-
+______
 
 ## Chasing usage
 
