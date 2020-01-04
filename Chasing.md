@@ -4,8 +4,9 @@
 ### What is Chasing
 
 Chasing refers to automatically targeting new emails related to the initial target.  
-A relationship between targets is typically when the source provider has emails from the same domain.  
-You can also use hunter.io's free tier API key to get related emails.
+A typical relationship between targets is when the source provider has emails from the same domain.  
+You can also use hunter.io's free tier API key to get related emails.  
+Extended chasing can look for target-able emails in all returned fields.  
 
 ### How is it done
 

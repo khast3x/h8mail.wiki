@@ -140,7 +140,7 @@ Done
 ### The budget nuclear data breach demonstration
 
 You might be having trouble getting the desired output if the number of emails gathered or found data is not enough.  
-h8mail includes a feature called [Chasing](Chasing) which hunts down related emails, and automatically scans them for leaked data.  
+h8mail includes a feature called [*chasing*](Chasing) which hunts down related emails, and automatically scans them for leaked data.  
 This can be done like so:
 ```shell
 $ h8mail -t fcorp.com -q domain --chase 4 --power-chase -c h8mail_config.ini --hide
