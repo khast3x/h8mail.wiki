@@ -59,5 +59,5 @@ _____
 
 ```bash
 $ docker run -ti kh4st3x00/h8mail -h
-$ docker run -ti kh4st3x00/h8mail -t john.smith@evilcorp.com
+$ docker run -ti kh4st3x00/h8mail -t john.smith@fcorp.com
 ```

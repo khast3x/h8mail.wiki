@@ -25,7 +25,7 @@ $ h8mail -t my_hashs.txt -q hash -c h8mail_config.ini
 
 Searching for all breached emails for a domain name:
 ```shell
-$ h8mail -t evilcorp.com -q domain
+$ h8mail -t fcorp.com -q domain
 ```
 
 ### Available data to query

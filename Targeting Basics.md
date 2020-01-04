@@ -13,12 +13,12 @@ h8mail is very flexible with finding emails. Since h8mail uses [regular expressi
 
 The simplest way to target an email is with `-t`:  
 ```shell
-$ h8mail -t john.smith@gmail.com
+$ h8mail -t john.smith@fcorp.com
 ```
 
 You can add multiple targets in a single run:
 ```shell
-$ h8mail -t john.smith@gmail.com alice.smith@gmail.com
+$ h8mail -t john.smith@fcorp.com alice.smith@fcorp.com
 ```
 
 ### Files and folders
@@ -39,7 +39,7 @@ $ h8mail -t data_dump/*.sql data_dump/*.html
 h8mail can search for email patterns in web pages, and automatically target them. h8mail can target URLs from the command line directly, or from files and folders, with one URL per line.  
 Such as:
 ```shell
-$ h8mail -u evilcorp.com/contacts
+$ h8mail -u fcorp.com/contacts
 $ h8mail -u my_extracted_urls.txt
 ```
 

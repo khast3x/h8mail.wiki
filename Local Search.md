@@ -13,11 +13,11 @@ Similar to the `-t` option, the `-lb` and `-gz` options can be given files, fold
 
 Using globing for a clear-text search:
 ```bash
-$ h8mail -t john.smith@gmail.com -lb ./Leaks/2019-* -sk
+$ h8mail -t john.smith@fcorp.com -lb ./Leaks/2019-* -sk
 ```
 Using multiple glob inputs, looking through .tar.gz compressed local data:
 ```bash
-$ h8mail -t john.smith@gmail.com -gz ../Collection1/ ../Collection2/EU_* -sk
+$ h8mail -t john.smith@fcorp.com -gz ../Collection1/ ../Collection2/EU_* -sk
 ```
 
 Since h8mail will target all implicitly indicated files, you can also glob with the extension:
@@ -27,7 +27,7 @@ $ h8mail -t targets.txt -gz dump/*.tar.gz -sk
 
 Looking for all emails from target domain:
 ```bash
-$ h8mail -t evilcorp.com -gz ../Collection1/ -sk --loose
+$ h8mail -t fcorp.com -gz ../Collection1/ -sk --loose
 ```
 
 Run multiple searches with regrouped results:

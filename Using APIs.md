@@ -47,11 +47,8 @@ $ h8mail -g
 ***snip***
 
 [>] Generated h8mail template configuration file (/home/user/h8mail_config.ini)
-
+Done
 ```
-h8mail can read keys by using a `h8mail_config.ini` file with `-c`, or by passing keys from the command line directly with `-k`.
-
-
 
 The configuration file format is as follows:
 ```ini
@@ -70,12 +67,13 @@ dehashed =
 
 In the above example, you'll notice a Leak-lookup public key, graciously generated for h8mail users. To activate, uncomment the line and make sure to pass to config file. The API can sometimes timeout. If that's the case, simply relaunch. 
 
+h8mail can read keys by using a `h8mail_config.ini` file with `-c`, or by passing keys from the command line directly with `-k`:
 ```shell
-$ h8mail -t john.smith@evilcorp.com -c h8mail_config.ini
+$ h8mail -t john.smith@fcorp.com -c h8mail_config.ini
 ```
 
 Keys and their respective values can also be passed from the command line, with the `-k` option. Format is like so:  
 ```
-$ h8mail -t john.smith@evilcorp.com -k "K=V, K=V" "K=V"
-$ h8mail -t john.smith@evilcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6ff9263"
+$ h8mail -t john.smith@fcorp.com -k "K=V, K=V" "K=V"
+$ h8mail -t john.smith@fcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6ff9263"
 ```
