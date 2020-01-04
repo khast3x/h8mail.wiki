@@ -1,7 +1,5 @@
 *This section covers searching for breach data locally using h8mail.*  
 
-## Local Search
-
 Local search for **clear-text** files can be performed using `-lb` or `--local-breach`.   
 Local search for **tar.gz compressed** files can be performed using `-gz` or `--gzip`.  
 You can pass multiple files or folders for each options.

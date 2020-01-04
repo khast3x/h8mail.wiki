@@ -1,7 +1,5 @@
 *h8mail is powered by APIs. Adding APIs increases h8mail's power.*
 
-## Using APIs
-
 h8mail is compatible with most breach searching APIs.  
 These services require user registration. Depending of the service, you can get a free API key for less data, and purchasable keys for all the data.  
 These services keep their databases updated with newer breaches, giving access to **a lot** of leaked data.

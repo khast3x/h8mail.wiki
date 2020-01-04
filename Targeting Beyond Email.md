@@ -1,8 +1,6 @@
 *This section covers search operators with h8mail's custom queries. You can specify your data type with the *custom query* option `-q` or `--custom-query`.*
 
 
-## Targeting beyond emails
-
 Using search operators greatly expands the amount of data you can correlate. h8mail can handle custom queries thanks scylla.sh's API.  
 Adding API keys significantly increases h8mail's power, so be sure to use them
 
