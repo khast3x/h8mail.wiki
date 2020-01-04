@@ -8,7 +8,7 @@ It has since grown into a full blown data breach investigation tool, but remains
 
 ### The budget data breach demonstration
 
-First, get API keys. Premium keys are optional but increases demo value tenfold, get a breach service API key from one of the [supported services](Using-APIs.md). Save the keys in a configuration file.    
+First, get API keys. Premium keys are optional but increase demo value tenfold. Get a breach service API key from one of the [supported services](Using-APIs.md). Save the keys in a configuration file.    
 
 Next, gather emails of your firm using TheHarvester. You can use either Kali, ParrotOS or Tsurugi as a VM.  
 Once you've gathered a fair number of emails, or even extracted emails from your IT department (with the required permissions beforehand), [install h8mail](Install.md).  
@@ -16,7 +16,7 @@ Once you've gathered a fair number of emails, or even extracted emails from your
 Run h8mail as you would against a list of emails, using the API saved earlier.  
 Use `--hide` to hide the most of the last characters of the passwords on-screen.
 
-```
+```shell
 $ h8mail -t emails.txt -c h8mail_config.ini --hide
 
 ***snip***
