@@ -13,8 +13,8 @@ First, get API keys. Premium keys are optional but increase demo value tenfold. 
 Next, gather emails of your firm using TheHarvester. You can use either Kali, ParrotOS or Tsurugi as a VM.  
 Once you've gathered a fair number of emails, or even extracted emails from your IT department (with the required permissions beforehand), [install h8mail](Install).  
 
-Run h8mail as you would against a list of emails, using the API saved earlier.  
-Use `--hide` to hide the most of the last characters of the passwords on-screen.
+Run h8mail as you would against a list of emails, using the API keys saved earlier.  
+Use `--hide` to hide the last characters of the passwords on-screen.
 
 ```shell
 $ h8mail -t emails.txt -c h8mail_config.ini --hide
