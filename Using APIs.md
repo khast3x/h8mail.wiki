@@ -22,17 +22,18 @@ This includes:
 * [scylla.sh](scylla.sh) (default) - [Donate!](https://www.buymeacoffee.com/Eiw47ImnT)
 * [leak-lookup.com](http://leak-lookup.com/api)
 * [snusbase.com](https://snusbase.com/register)
-* [weleakinfo.com](https://weleakinfo.com/api)
+* [weleakinfo.com](https://weleakinfo.com/api) - *Currently offline* 
+* [dehashed.com](https://dehashed.com)
 
 Here is the list of the supported queries by API provider (excluding the email-only APIs):
 
 |            |      username      |       domain       |        hash        |      password      |         ip         |
 |------------|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
-| WeLeakInfo | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| *WeLeakInfo* | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | LeakLookup | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
 | Snusbase   | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Scylla   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-
+| Dehashed   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 ____
 
 ### Configuration file & keys
@@ -51,16 +52,18 @@ Done
 The configuration file format is as follows:
 ```ini
 [h8mail]
-hunterio =
-hibp =
-snusbase_url =
-snusbase_token =
-; leak-lookup_pub = 1bf94ff907f68d511de9a610a6ff9263
-leak-lookup_priv =
-weleakinfo_pub =
-weleakinfo_priv =
-emailrep = 
-dehashed =
+; h8mail will automatically detect present keys & launch services accordingly
+; Uncomment to activate
+;hunterio = 
+;snusbase_token = 
+;weleakinfo_priv = 
+;weleakinfo_pub = 
+;hibp = 
+;leak-lookup_pub = 1bf94ff907f68d511de9a610a6ff9263
+;leak-lookup_priv = 
+;emailrep = 
+;dehashed_email = 
+;dehashed_key =
 ```
 
 In the above example, you'll notice a Leak-lookup public key, graciously generated for h8mail users. To activate, uncomment the line and make sure to pass to config file. The API can sometimes timeout. If that's the case, simply relaunch. 
