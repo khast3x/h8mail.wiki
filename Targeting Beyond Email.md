@@ -38,3 +38,5 @@ This includes:
 * **password**
 
 By default, h8mail will search for emails, using emailrep.io, hunter.io and scylla.sh.
+
+Some API providers may support additional fields. Check the [API Wiki page](Using-APIs) for a full list.

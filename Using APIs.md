@@ -78,3 +78,25 @@ Keys and their respective values can also be passed from the command line, with 
 $ h8mail -t john.smith@fcorp.com -k "K=V, K=V" "K=V"
 $ h8mail -t john.smith@fcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6ff9263"
 ```
+
+
+### Additional search operators
+
+Additionally, some API providers supports additional search operators.
+
+#### Dehashed
+
+```
+id, email, ip, username, password, hash, hash_type, name, vin, address, phone, database_name 
+```
+
+#### LeakLookup
+
+```
+address, address1, address2, country, email, firstname, ipaddress, lastname, middlename, mobile, number, password, phone, postcode, salt, state, userid, username, zip, zipcode
+```
+
+#### Snusbase
+```
+email, username, name, ip, password, hash
+```
