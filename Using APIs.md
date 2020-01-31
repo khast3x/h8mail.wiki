@@ -34,6 +34,7 @@ Here is the list of the supported queries by API provider (excluding the email-o
 | Snusbase   | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Scylla   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Dehashed   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+
 ____
 
 ### Configuration file & keys
@@ -79,6 +80,7 @@ $ h8mail -t john.smith@fcorp.com -k "K=V, K=V" "K=V"
 $ h8mail -t john.smith@fcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6ff9263"
 ```
 
+*Please note that some APIs might timeout depending on the traffic loads. If that is the case, simply relaunch as backend caching should have your request ready by then.*
 
 ### Additional search operators
 

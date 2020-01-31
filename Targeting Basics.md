@@ -28,13 +28,14 @@ $ h8mail -t data_dump/*.sql data_dump/*.html
 
 ### URLs
 
-h8mail can search for email patterns in web pages, and automatically target them. h8mail can target URLs from the command line directly, or from files and folders, with one URL per line.  
+h8mail can search for email patterns in web pages, and automatically target them using `-u` or `--url`. h8mail can target URLs from the command line directly, or from files and folders, with one URL per line.  
 Such as:
 ```shell
 $ h8mail -u fcorp.com/contacts
 $ h8mail -u my_extracted_urls.txt
 ```
 
+*When using `-u`, h8mail will use a generic User Agent instead of the explicit one, used for APIs.*
 
 _____
 
