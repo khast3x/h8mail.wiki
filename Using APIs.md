@@ -82,7 +82,7 @@ $ h8mail -t john.smith@fcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6f
 
 ### Additional search operators
 
-Additionally, some API providers supports additional search operators.
+Some API providers supports additional search operators.
 
 #### Dehashed
 
