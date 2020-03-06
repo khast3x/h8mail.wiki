@@ -1,7 +1,8 @@
 
 ### Requirements
 
-h8mail 2.0 only requires the python `requests` module to run.
+h8mail 2.0 only requires the python `requests` module to run.  
+h8mail requires python 3.6 or higher. Use `python --version` to know which version you are running.
 
 ### Stable release (best)
 
