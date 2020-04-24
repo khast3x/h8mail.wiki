@@ -11,7 +11,7 @@ These services keep their databases updated with newer breaches, giving access t
 Adding API keys from additional API services will further enrich your results.
 
 Some APIs only work for emails. This is the case for:
-* [emailrep.io](https://emailrep.io/key) (default - free tier)
+* [emailrep.io](https://emailrep.io/key) (requires key - free tier)
 * [hunter.io](https://hunter.io/api) (default - free tier)
 * [haveibeenpwned.com](https://haveibeenpwned.com/API/Key)
 
