@@ -30,7 +30,7 @@ Here is the list of the supported queries by API provider (excluding the email-o
 
 |  | username | domain | hash | password | ip |
 |-|-|-|-|-|-|
-| ~~WeLeakInfo*~~ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| ~~WeLeakInfo~~ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | LeakLookup | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | :white_check_mark: |
 | Snusbase | :white_check_mark: |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Scylla | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
