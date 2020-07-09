@@ -22,9 +22,9 @@ This includes:
 * [scylla.sh](scylla.sh) (default) - [Donate!](https://www.buymeacoffee.com/Eiw47ImnT)
 * [leak-lookup.com](http://leak-lookup.com/api)
 * [snusbase.com](https://snusbase.com/register)
-* [weleakinfo.com](https://weleakinfo.com/api) - *Currently offline* 
-* [dehashed.com](https://dehashed.com) - *Currently offline*
-* [intelx.io](https://intelx.io/) - Free [trial key](https://intelx.io/signup)
+* [weleakinfo.com](https://weleakinfo.com/api) - *currently offline* 
+* [dehashed.com](https://dehashed.com) - *currently offline*
+* [intelx.io](https://intelx.io/) - free [trial key](https://intelx.io/signup)
 
 Here is the list of the supported queries by API provider (excluding the email-only APIs):
 
