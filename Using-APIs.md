@@ -23,17 +23,19 @@ This includes:
 * [leak-lookup.com](http://leak-lookup.com/api)
 * [snusbase.com](https://snusbase.com/register)
 * [weleakinfo.com](https://weleakinfo.com/api) - *Currently offline* 
-* [dehashed.com](https://dehashed.com)
+* [dehashed.com](https://dehashed.com) - *Currently offline*
+* [intelx.io](https://intelx.io/) - Free [trial key](https://intelx.io/signup)
 
 Here is the list of the supported queries by API provider (excluding the email-only APIs):
 
-|            |      username      |       domain       |        hash        |      password      |         ip         |
-|------------|:------------------:|:------------------:|:------------------:|:------------------:|:------------------:|
-| *WeLeakInfo* | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| LeakLookup | :white_check_mark: | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: |
-| Snusbase   | :white_check_mark: |                    | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Scylla   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Dehashed   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+|  | username | domain | hash | password | ip |
+|-|-|-|-|-|-|
+| ~~WeLeakInfo*~~ | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| LeakLookup | :white_check_mark: | :white_check_mark: |  | :white_check_mark: | :white_check_mark: |
+| Snusbase | :white_check_mark: |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Scylla | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Dehashed | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| IntelX | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 ____
 
@@ -86,8 +88,8 @@ $ h8mail -t john.smith@fcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6f
 
 Some API providers supports additional search operators.
 
-#### Dehashed
-
+#### Dehashed  
+*Currently offline*
 ```
 id, email, ip, username, password, hash, hash_type, name, vin, address, phone, database_name 
 ```
@@ -101,4 +103,9 @@ address, address1, address2, country, email, firstname, ipaddress, lastname, mid
 #### Snusbase
 ```
 email, username, name, ip, password, hash
+```
+
+#### IntelX
+```
+email, domain, hash, URL, IP, CIDR, phone number, bitcoin address, MAC address, credit card number, social security number, IBAN
 ```
