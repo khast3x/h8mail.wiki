@@ -59,14 +59,17 @@ The configuration file format is as follows:
 ; Uncomment to activate
 ;hunterio = 
 ;snusbase_token = 
-;weleakinfo_priv = 
-;weleakinfo_pub = 
+;;weleakinfo_priv = 
+;;weleakinfo_pub = 
 ;hibp = 
 ;leak-lookup_pub = 1bf94ff907f68d511de9a610a6ff9263
 ;leak-lookup_priv = 
 ;emailrep = 
 ;dehashed_email = 
 ;dehashed_key =
+;intelx_key = 
+;intelx_maxfile = 10
+
 ```
 
 In the above example, you'll notice a Leak-lookup public key, graciously generated for h8mail users. To activate, uncomment the line and make sure to pass to config file. The API can sometimes timeout. If that's the case, simply relaunch. 
