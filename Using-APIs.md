@@ -109,7 +109,7 @@ email, username, name, ip, password, hash
 ```
 
 #### IntelX  
-*IntelX backend will recognize the data format automatically, no need to use custom queries*
+*IntelX backend will recognize the data format automatically, no need to use custom queries. Use `--debug` to keep downloaded files*
 ```
 email, domain, hash, URL, IP, CIDR, phone number, bitcoin address, MAC address, credit card number, social security number, IBAN
 ```
