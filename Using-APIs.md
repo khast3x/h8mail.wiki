@@ -108,7 +108,8 @@ address, address1, address2, country, email, firstname, ipaddress, lastname, mid
 email, username, name, ip, password, hash
 ```
 
-#### IntelX
+#### IntelX  
+*IntelX backend will recognize the data format automatically, no need to use custom queries*
 ```
 email, domain, hash, URL, IP, CIDR, phone number, bitcoin address, MAC address, credit card number, social security number, IBAN
 ```
