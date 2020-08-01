@@ -19,8 +19,8 @@ Some APIs only work for emails. This is the case for:
 
 The rest of the included APIs support different types of data to target.
 This includes:
-* [scylla.sh](scylla.sh) (default) - [Donate!](https://www.buymeacoffee.com/Eiw47ImnT)
-* [leak-lookup.com](http://leak-lookup.com/api)
+* [scylla.sh](https://scylla.sh) (default) - [Fund!](https://www.kickstarter.com/projects/1016921090/riego-automatically-water-your-houseplants)
+* [leak-lookup.com](https://leak-lookup.com/api)
 * [snusbase.com](https://snusbase.com/register)
 * [weleakinfo.com](https://weleakinfo.com/api) - *currently offline* 
 * [dehashed.com](https://dehashed.com) - *currently offline*
