@@ -92,7 +92,7 @@ $ h8mail -t john.smith@fcorp.com -k "leak-lookup_pub=1bf94ff907f68d511de9a610a6f
 Some API providers supports additional search operators.
 
 #### Dehashed  
-*Currently offline*
+
 ```
 id, email, ip, username, password, hash, hash_type, name, vin, address, phone, database_name 
 ```
