@@ -23,7 +23,7 @@ This includes:
 * [leak-lookup.com](https://leak-lookup.com/api)
 * [snusbase.com](https://snusbase.com/register)
 * [weleakinfo.com](https://weleakinfo.com/api) - *currently offline* 
-* [dehashed.com](https://dehashed.com) - *currently offline*
+* [dehashed.com](https://dehashed.com)
 * [intelx.io](https://intelx.io/) - free [trial key](https://intelx.io/signup)
 
 Here is the list of the supported queries by API provider (excluding the email-only APIs):
