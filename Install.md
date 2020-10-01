@@ -43,14 +43,14 @@ Once you have a copy of the source, you can install it with:
 
 ```bash
 $ cd h8mail/
-$ python setup.py install
+$ python3 setup.py install
 $ h8mail -h
 ```
 
 Or just running it as a module:
 ```bash
 $ cd h8mail/
-$ python -m h8mail -h
+$ python3 -m h8mail -h
 ```
 _____
 
