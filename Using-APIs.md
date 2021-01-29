@@ -70,6 +70,8 @@ The configuration file format is as follows:
 ;dehashed_key =
 ;intelx_key = 
 ;intelx_maxfile = 10
+;breachdirectory_user = 
+;breachdirectory_pass = 
 
 ```
 
