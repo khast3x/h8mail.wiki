@@ -25,6 +25,7 @@ This includes:
 * [weleakinfo.com](https://weleakinfo.com/api) - *currently offline* 
 * [dehashed.com](https://dehashed.com)
 * [intelx.io](https://intelx.io/) - free [trial key](https://intelx.io/signup)
+* [breachdirectory.tk](breachdirectory.tk) - free for infosec students and pros
 
 Here is the list of the supported queries by API provider (excluding the email-only APIs):
 
@@ -36,7 +37,7 @@ Here is the list of the supported queries by API provider (excluding the email-o
 | Scylla | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Dehashed | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | IntelX | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-
+| BreachDirectory | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |  |
 ____
 
 ### Configuration file & keys
