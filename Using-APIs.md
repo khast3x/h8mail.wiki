@@ -21,7 +21,7 @@ The rest of the included APIs support different types of data to target.
 This includes:
 * [scylla.sh](https://scylla.sh) (default) - [Fund!](https://www.kickstarter.com/projects/1016921090/riego-automatically-water-your-houseplants)
 * [leak-lookup.com](https://leak-lookup.com/api)
-* [snusbase.com](https://snusbase.com/register)
+* [snusbase.com](https://api.snusbase.com/admin/purchase)
 * [weleakinfo.com](https://weleakinfo.com/api) - *currently offline* 
 * [dehashed.com](https://dehashed.com)
 * [intelx.io](https://intelx.io/) - free [trial key](https://intelx.io/signup)
